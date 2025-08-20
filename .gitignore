@@ -1,0 +1,15 @@
+data/lite/images/*
+data/rel/images/*
+data/single_object/images/*
+data/two_object/images/*
+
+data/rel/gen.json
+data/rel/train.json
+data/rel/val.json
+
+*runs/
+
+Sports-Cooking_Test/data/images/cooking/*
+Sports-Cooking_Test/data/images/sports/*
+
+__*

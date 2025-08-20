@@ -1,0 +1,12 @@
+,file_name,pos,neg_0,neg_1,neg_2,neg_3,colour_label,shape_label,imagevec_svm
+0,CLEVR_new_large_blue_metal_cube000000.png,blue cube,brown cube,gray sphere,green sphere,yellow cylinder,0,0,"[0.8338311116335815, 0.16616888836641872]"
+1,CLEVR_new_large_blue_metal_cube000001.png,blue cube,purple sphere,cyan cylinder,gray sphere,brown cube,0,0,"[0.8034797345054921, 0.19652026549450788]"
+2,CLEVR_new_large_blue_metal_cube000002.png,blue cube,purple cylinder,green cylinder,brown cylinder,gray cylinder,0,0,"[0.833867309508304, 0.16613269049169627]"
+3,CLEVR_new_large_blue_metal_cube000003.png,blue cube,blue cylinder,yellow cylinder,red sphere,red cube,0,0,"[0.999588736944964, 0.00041126305503593846]"
+4,CLEVR_new_large_blue_metal_cube000004.png,blue cube,red sphere,green cylinder,gray sphere,brown cube,0,0,"[0.8335772937218923, 0.16642270627810765]"
+5,CLEVR_new_large_blue_metal_cube000005.png,blue cube,purple sphere,gray cylinder,blue cylinder,cyan cylinder,0,0,"[0.811709370028813, 0.18829062997118676]"
+6,CLEVR_new_large_blue_metal_cube000006.png,blue cube,red cube,blue cylinder,green sphere,cyan cube,0,0,"[0.8337711714239476, 0.16622882857605223]"
+7,CLEVR_new_large_blue_metal_cube000007.png,blue cube,cyan cube,purple cylinder,red sphere,cyan sphere,0,0,"[0.8337435058605711, 0.16625649413942886]"
+8,CLEVR_new_large_blue_metal_cube000008.png,blue cube,purple sphere,gray cube,blue cylinder,blue sphere,0,0,"[0.833867314170011, 0.16613268582998925]"
+9,CLEVR_new_large_blue_metal_cube000009.png,blue cube,gray sphere,yellow cube,cyan cube,cyan cylinder,0,0,"[0.8336143741124407, 0.16638562588755954]"
+10,CLEVR_new_small_green_rubber_cube000000.png,green cube,gray sphere,brown sphere,cyan cylinder,yellow sphere,1,0,"[0.8338949643106043, 0.16610503568939572]"

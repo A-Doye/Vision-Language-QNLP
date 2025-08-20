@@ -1,0 +1,12 @@
+file_name,pos,neg_0,neg_1,neg_2,neg_3
+CLEVR_new_large_blue_metal_cube000000.png,blue cube,brown cube,gray sphere,green sphere,yellow cylinder
+CLEVR_new_large_blue_metal_cube000001.png,blue cube,purple sphere,cyan cylinder,gray sphere,brown cube
+CLEVR_new_large_blue_metal_cube000002.png,blue cube,purple cylinder,green cylinder,brown cylinder,gray cylinder
+CLEVR_new_large_blue_metal_cube000003.png,blue cube,blue cylinder,yellow cylinder,red sphere,red cube
+CLEVR_new_large_blue_metal_cube000004.png,blue cube,red sphere,green cylinder,gray sphere,brown cube
+CLEVR_new_large_blue_metal_cube000005.png,blue cube,purple sphere,gray cylinder,blue cylinder,cyan cylinder
+CLEVR_new_large_blue_metal_cube000006.png,blue cube,red cube,blue cylinder,green sphere,cyan cube
+CLEVR_new_large_blue_metal_cube000007.png,blue cube,cyan cube,purple cylinder,red sphere,cyan sphere
+CLEVR_new_large_blue_metal_cube000008.png,blue cube,purple sphere,gray cube,blue cylinder,blue sphere
+CLEVR_new_large_blue_metal_cube000009.png,blue cube,gray sphere,yellow cube,cyan cube,cyan cylinder
+CLEVR_new_small_green_rubber_cube000000.png,green cube,gray sphere,brown sphere,cyan cylinder,yellow sphere
